@@ -8,7 +8,7 @@ No firmware changes, hardware modifications, Home Assistant or ioBroker are requ
 
 | Item | Result |
 | --- | --- |
-| Appliance | Comfee 20 L, label reported as `CDOKE-20DEN7(EU)` (exact spelling not independently verified) |
+| Appliance | Comfee 20 L, labeled as `CDDKE-20DEN7(EU)` |
 | Internal model | `00000Q12`, device type `0xA1` |
 | Host | Linux, BlueZ 5.85, Python 3.14 |
 | BLE handshake and identity query | Successful on original experimental script |
