@@ -10,7 +10,7 @@ Connect your dehumidifier to your local network and integrate it into home autom
 - No hardware modifications
 - No firmware replacement
 
-Successfully tested on a Comfee 20L dehumidifier after completely deleting the manufacturer's cloud account.
+Successfully tested on a Comfee 20L dehumidifier with no active Midea cloud account and no manufacturer's app installed. 
 
 Existing V3 tokens and keys remain usable for local device communication in our tested setup. Obtaining these credentials from a factory-new device without a cloud account has not yet been tested.
 
