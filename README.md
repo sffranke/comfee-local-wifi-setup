@@ -1,6 +1,20 @@
 # Comfee Local Wi-Fi Setup
 
-**Experimental release 0.1.0** — a standalone Python CLI for configuring Wi-Fi on compatible Comfee/Midea dehumidifiers over Bluetooth Low Energy (BLE), without a vendor app or cloud account in the CLI.
+**Experimental release 0.1.0** — A standalone Python CLI for configuring Wi-Fi on compatible Comfee/Midea dehumidifiers over Bluetooth Low Energy (BLE).
+
+Connect your dehumidifier to your local network and integrate it into home automation systems such as ioBroker.
+
+- No manufacturer app
+- No active cloud account
+- No cloud API calls during Wi-Fi provisioning
+- No hardware modifications
+- No firmware replacement
+
+Successfully tested on a Comfee 20L dehumidifier after completely deleting the manufacturer's cloud account.
+
+Existing V3 tokens and keys remain usable for local device communication in our tested setup. Obtaining these credentials from a factory-new device without a cloud account has not yet been tested.
+
+**Your device. Your network. Your control.**
 
 No firmware changes, hardware modifications, Home Assistant or ioBroker are required for provisioning. The tool communicates locally with the appliance's existing BLE configuration service. It does not retrieve LAN credentials or provide ongoing appliance control.
 
