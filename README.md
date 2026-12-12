@@ -33,6 +33,22 @@ The original experimental script successfully reconnected one previously registe
 
 **Important distinction:** the CLI itself makes no cloud requests. Whether the original appliance firmware contacts the vendor cloud during setup is not established. Provisioning with Internet blocked, long-term offline operation and persistence across power loss have not yet been verified. This is not a claim of fully cloud-free first-time commissioning.
 
+## Persistence after a power cycle
+
+Successfully verified that the Comfee dehumidifier retains its Wi-Fi configuration and local authentication credentials (token and key) after a complete power cycle, without an active Midea cloud account or the manufacturer's app.
+
+- Wi-Fi configuration survives a power cycle.
+- The original device ID remains unchanged.
+- Existing token and key remain valid.
+- Local V3 communication works without a cloud account.
+- No repeated Bluetooth provisioning is required.
+
+**Known ioBroker issue:** The Midea adapter (v1.9.0) did not automatically reconnect after the dehumidifier was disconnected from power. Restarting the adapter immediately restored local communication.
+
+This appears to be a reconnection issue in the ioBroker Midea adapter, rather than a limitation of the Bluetooth provisioning tool.
+
+A possible workaround is to implement a watchdog that automatically restarts the adapter whenever the dehumidifier is reachable on the network but reported as offline by ioBroker.
+
 ## Install
 
 Linux with a working BLE adapter, BlueZ and Python 3.11 or newer. On Debian/Ubuntu, install the system packages if needed:
